@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Streamlit files
+.streamlit/
+.streamlit/
+app.py
+
+# macOS related files
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# IDE related files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+
+# Virtual environments
+.venv
+.env
